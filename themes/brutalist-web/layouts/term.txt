@@ -1,6 +1,6 @@
-{{ .Title }} — {{ .Permalink }}
+{{ .Title }} — {{ .RelPermalink }}
 
 {{ range .Pages }}{{ .Date.Format "2006-01-02" }}  {{ .Title }}
-{{ .Permalink }}
+{{ .RelPermalink }}
 
 {{ end -}}

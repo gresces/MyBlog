@@ -1,10 +1,10 @@
-{{ site.Title }} — {{ site.Home.Permalink }}
+{{ site.Title }} — {{ site.Home.RelPermalink }}
 {{ site.Params.description }}
 
 {{ range site.RegularPages }}{{ .Date.Format "2006-01-02" }}  {{ .Title }}
-{{ .Permalink }}
+{{ .RelPermalink }}
 
 {{ end -}}
 Tags
-{{ range site.Taxonomies.tags.Alphabetical }}{{ .Page.LinkTitle }} ({{ .Count }}) — {{ .Page.Permalink }}
+{{ range site.Taxonomies.tags.Alphabetical }}{{ .Page.LinkTitle }} ({{ .Count }}) — {{ .Page.RelPermalink }}
 {{ end -}}

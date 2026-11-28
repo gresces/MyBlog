@@ -1,4 +1,4 @@
-{{ .Title }} — {{ .Permalink }}
+{{ .Title }} — {{ .RelPermalink }}
 
-{{ range .Data.Terms.Alphabetical }}{{ .Page.LinkTitle }} ({{ .Count }}) — {{ .Page.Permalink }}
+{{ range .Data.Terms.Alphabetical }}{{ .Page.LinkTitle }} ({{ .Count }}) — {{ .Page.RelPermalink }}
 {{ end -}}
