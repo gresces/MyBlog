@@ -1,13 +1,7 @@
 {{ define "main" }}
-<header class="home-header">
-  <h1>{{ site.Title }}</h1>
-  {{- with site.Params.description }}
-  <p class="home-description">{{ . }}</p>
-  {{- end }}
-  <nav class="home-links" aria-label="站点导航">
-    <a href="{{ "/posts/" | relLangURL }}">全部文章</a>
-    <a href="{{ "/tags/" | relLangURL }}">全部标签</a>
-  </nav>
-</header>
-{{ partial "post-list.html" site.RegularPages }}
+{{- $posts := site.RegularPages }}
+<h1 class="visually-hidden">{{ site.Title }}</h1>
+<p class="home-lede">{{ site.Params.description }}</p>
+<p class="home-meta">{{ len $posts }} 篇文章 · {{ len site.Taxonomies.tags }} 个标签</p>
+{{ partial "post-list.html" $posts }}
 {{ end }}

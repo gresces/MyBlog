@@ -1,7 +1,7 @@
 {{ define "main" }}
 <header class="page-header">
   <h1>{{ .Title }}</h1>
-  <p class="post-meta">共 {{ len .Pages }} 篇</p>
+  <p class="page-meta">标签 · 共 {{ len .Pages }} 篇文章</p>
 </header>
 {{ partial "post-list.html" .Pages }}
 {{ end }}

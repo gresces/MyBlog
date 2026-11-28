@@ -277,20 +277,10 @@ uv run server.py
 ### 3.5 使用这个Server
 
 <div class="video-wrapper">
-
-<video
-    controls
-    src="video.webm"
-    
-    
-    >
-        <p>
-            Your browser doesn't support HTML5 video. Here is a
-            <a href="video.webm">link to the video</a> instead.
-        </p>
-    </video>
-
+<video controls preload="metadata" src="video.webm"></video>
 </div>
+
+[下载视频](video.webm)
 
 本节使用python编写了MCP server 并使用n8n中的MCP Client节点连接，如果你有更加复杂的节点需求，只需要更改Server中的工具即可。
 
