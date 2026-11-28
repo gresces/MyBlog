@@ -11,6 +11,9 @@
 {{- end }}
 {{- $css := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- with .OutputFormats.Get "txt" }}
+<link rel="alternate" type="text/plain" href="{{ .Permalink }}" title="Plain text">
+{{- end }}
 {{- if .Params.katex }}
 <link rel="stylesheet" href="{{ "/katex/katex.min.css" | relURL }}">
 <script defer src="{{ "/katex/katex.min.js" | relURL }}"></script>

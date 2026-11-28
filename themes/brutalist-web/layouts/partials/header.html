@@ -10,8 +10,11 @@
       <a href="{{ "/posts/" | relLangURL }}">Posts</a>
       <a href="{{ "/tags/" | relLangURL }}">Tags</a>
       {{- end }}
-      {{- with site.Home.OutputFormats.Get "rss" }}
-      <a href="{{ .RelPermalink }}">RSS</a>
+      {{- $txt := .OutputFormats.Get "txt" }}
+      {{- with $txt }}
+      <a href="{{ .RelPermalink }}">TEXT</a>
+      {{- else }}
+      <a href="{{ "index.txt" | relLangURL }}">TEXT</a>
       {{- end }}
     </nav>
   </div>

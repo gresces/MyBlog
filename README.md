@@ -20,6 +20,14 @@ hugo                  # 构建到 public/
 
 需要 Hugo extended ≥ 0.146（当前验证版本 v0.170.1）。
 
+## 纯文本输出
+
+每个页面右上角的 `TEXT` 链接指向同页的 `index.txt`：
+
+- 文章页：`Title / Date / URL / Tags` 元数据 + 原始 Markdown 正文，供 agent 直接读取。
+- 首页、文章列表、标签页与标签详情页：条目、日期和链接清单。
+- 页面 `<head>` 同时声明 `text/plain` alternate。
+
 ## 内容约定
 
 Front matter：

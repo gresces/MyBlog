@@ -1,0 +1,4 @@
+{{ .Title }} — {{ .Permalink }}
+
+{{ range .Data.Terms.Alphabetical }}{{ .Page.LinkTitle }} ({{ .Count }}) — {{ .Page.Permalink }}
+{{ end -}}

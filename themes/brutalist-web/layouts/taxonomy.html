@@ -2,7 +2,6 @@
 <header class="page-header">
   <h1>{{ .Title }}</h1>
   {{- $terms := .Data.Terms.Alphabetical }}
-  <p class="page-meta">共 {{ len $terms }} 个标签</p>
   {{- with .Content }}
   <div class="content">{{ . }}</div>
   {{- end }}

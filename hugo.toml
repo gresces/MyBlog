@@ -34,3 +34,20 @@ copyright = '© 2026 Gresces'
     startLevel = 2
     endLevel = 3
     ordered = false
+
+[mediaTypes]
+  [mediaTypes."text/plain"]
+    suffixes = ['txt']
+
+[outputFormats.TXT]
+  mediaType = 'text/plain'
+  baseName = 'index'
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ['HTML', 'RSS', 'TXT']
+  section = ['HTML', 'RSS', 'TXT']
+  taxonomy = ['HTML', 'RSS', 'TXT']
+  term = ['HTML', 'RSS', 'TXT']
+  page = ['HTML', 'TXT']
