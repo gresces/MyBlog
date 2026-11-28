@@ -1,0 +1,43 @@
+# Gresces Blog (Hugo workspace)
+
+Hugo 工作区，使用本地主题 `themes/brutalist-web`（风格来源：[StyleKit — 网页粗野主义](https://www.stylekit.top/zh/styles/brutalist-web)）。
+
+## 结构
+
+```
+hugo.toml                 # 站点配置（baseURL / 菜单 / goldmark / chroma）
+archetypes/default.md     # hugo new 模板
+content/posts/<slug>/     # 每篇文章一个 page bundle，index.md + 文章内图片
+themes/brutalist-web/     # 主题：layouts / assets/css / static/katex
+```
+
+## 本地预览
+
+```sh
+hugo server -D        # http://localhost:1313/
+hugo                  # 构建到 public/
+```
+
+需要 Hugo extended ≥ 0.146（当前验证版本 v0.170.1）。
+
+## 内容约定
+
+Front matter：
+
+```yaml
+title: 标题
+date: 2026-07-01T19:40:09+08:00
+tags: ["Agent"]
+summary: 列表页摘要
+draft: false
+katex: true   # 需要渲染 $$...$$ 时打开
+toc: true     # 显示文内目录
+```
+
+文章图片放在同一 page bundle 内，Markdown 中用相对路径 `image.png` 引用。
+
+## 迁移说明
+
+- `content/posts/` 来自两处：`../gresces.github.io/posts/`（2025–2026 的 7 篇，原为构建后的 HTML，已转回 Markdown）与 `../articles/posts/`（2023 年的 29 篇 Markdown，其中 2 篇保留 `draft: true`）。
+- 构建产物中未包含新文章的标签，因此 2025–2026 文章暂无 `tags`；2023 文章保留原标签。
+- 2023 文章引用的 `/images/...` 本地图片在公开仓库中不存在，对应链接仍会 404。
