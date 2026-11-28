@@ -46,6 +46,6 @@ toc: true     # 显示文内目录
 
 ## 迁移说明
 
-- `content/posts/` 来自两处：`../gresces.github.io/posts/`（2025–2026 的 7 篇，原为构建后的 HTML，已转回 Markdown）与 `../articles/posts/`（2023 年的 29 篇 Markdown，其中 2 篇保留 `draft: true`）。
-- 构建产物中未包含新文章的标签，因此 2025–2026 文章暂无 `tags`；2023 文章保留原标签。
-- 2023 文章引用的 `/images/...` 本地图片在公开仓库中不存在，对应链接仍会 404。
+- `content/posts/` 只保留线上 7 篇（2025–2026），由 `../gresces.github.io/posts/` 的构建 HTML 转回 Markdown。
+- 2023 年的 29 篇旧文已删除；主题里的 `keepit` 短代码一并移除。
+- 7 篇的标签依据线上 `/tags/<tag>/index.xml` 恢复：Agent、Cpp、Plugin、Mcp、N8n、Python、Security、Software、Technical-Analysis、Tool、Vulnerability、Container、Crypto、Osdi。

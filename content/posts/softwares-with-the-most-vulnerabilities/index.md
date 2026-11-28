@@ -1,7 +1,7 @@
 ---
 title: "软件漏洞排行"
 date: 2025-06-13T21:54:12+08:00
-tags: []
+tags: ["Security", "Vulnerability"]
 summary: "在进行程序分析时可能会想要知道哪些软件的漏洞更多，从而对已有的方法进行“回测”。本文提供了一个漏洞排行列表以供使用。"
 draft: false
 katex: false

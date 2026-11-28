@@ -1,7 +1,7 @@
 ---
 title: "用 C ABI 编写可动态加载的 C++ 插件"
 date: 2026-06-13T22:33:03+08:00
-tags: []
+tags: ["Cpp", "Plugin", "Software"]
 summary: "C++ 插件系统最容易踩坑的地方不在 dlopen 或 LoadLibrary 本身，而在动态库边界上：C++ 名字改编、编译器 ABI、对象析构位置、动态库卸载顺序都会影响稳定性。一个实用的做法是把动态库边界压缩成一小组 C ABI 函数，业务接口仍然留在 C++ 里。"
 draft: false
 katex: false

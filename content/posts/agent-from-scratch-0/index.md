@@ -1,7 +1,7 @@
 ---
 title: "从零构建Agent-#0 框架"
 date: 2026-07-01T19:40:09+08:00
-tags: []
+tags: ["Agent", "Cpp", "Software", "Tool"]
 summary: "从零构建一个属于自己的 Agent 是一个非常简单且有用的事情，它可以帮助你完成很多现有 Agent 无法做到的事情，例如同时执行 Agent 提示词和执行 shell 指令。"
 draft: false
 katex: false

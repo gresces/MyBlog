@@ -1,7 +1,7 @@
 ---
 title: "Scalene: Python分析器"
 date: 2025-06-12T21:49:26+08:00
-tags: []
+tags: ["Python", "Osdi"]
 summary: "本文介绍一下SCALENE的实现原理。SCALENE是一个专门为Python设计的分析器，能够同时分析CPU时间、内存使用情况和GPU使用情况，并提供细粒度(行粒度)的性能信息。总之，按照文章的说明，它比之前的分析器都NB。"
 draft: false
 katex: false

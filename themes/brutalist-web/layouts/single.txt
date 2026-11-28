@@ -13,7 +13,6 @@
 {{- $up := "" -}}
 {{- range seq $depth -}}{{- $up = printf "%s../" $up -}}{{- end -}}
 {{- $body := .RawContent -}}
-{{- $body = replaceRE `\{\{<\s*/?keepit\s*>\}\}` "" $body -}}
 {{- $body = replaceRE `\]\(/` (printf "](%s" $up) $body -}}
 {{- $body = replaceRE `(src|href)="/` (printf "$1=\"%s" $up) $body -}}
 {{- printf "%s\n%s\n" $meta (trim $body "\r\n") -}}

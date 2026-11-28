@@ -1,7 +1,7 @@
 ---
 title: "基于n8n的MCP实用构建"
 date: 2025-06-11T00:28:22+08:00
-tags: []
+tags: ["Agent", "Mcp", "N8n"]
 summary: "在n8n中构建一个agent工作流；在n8n中添加自定义mcp client；使用python构建mcp server并在n8n工作流中连接。"
 draft: false
 katex: false

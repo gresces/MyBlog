@@ -1,7 +1,7 @@
 ---
 title: "技术分析指标-#1 MA"
 date: 2025-08-06T23:52:37+08:00
-tags: []
+tags: ["Technical-Analysis", "Crypto"]
 summary: "指标是一些对于已有市场数据的处理，因此不能表明未来的市场行情，仅能作为一个用于判断将来可能的趋势的判据，具体操作时需要自行研判行情。本文介绍MA指标，以及衍生的EMA等指标，并介绍其常见的用法（金叉、死叉）。"
 draft: false
 katex: true

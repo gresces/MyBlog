@@ -1,7 +1,7 @@
 ---
 title: "使用ssh连接toolbox"
 date: 2025-06-16T18:41:43+08:00
-tags: []
+tags: ["Tool", "Container"]
 summary: "使用vscode连接toolbox容器比较困难，使用ssh是其中一条比较简单的途径。"
 draft: false
 katex: false
