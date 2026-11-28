@@ -20,6 +20,14 @@ hugo                  # 构建到 public/
 
 需要 Hugo extended ≥ 0.146（当前验证版本 v0.170.1）。
 
+## 部署
+
+推送 `main` 后，`.github/workflows/pages.yml` 会构建并发布到 GitHub Pages：
+
+https://gresces.github.io/MyBlog/
+
+工作流用 `actions/configure-pages` 获取 Pages 的 base URL，再通过 `hugo --baseURL` 注入，因此 `/MyBlog/` 子路径下的资源、`.txt` 链接和相对路径都能正确解析。
+
 ## 纯文本输出
 
 每个页面右上角的 `TEXT` 链接指向同页的 `index.txt`：
