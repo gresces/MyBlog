@@ -14,6 +14,15 @@
   --page: 752px;
 }
 
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --black: #ebe7df;
+  --white: #11100f;
+  --link: #d7c4ad;
+  --visited: #c9b49a;
+  --gray: #9f968d;
+}
+
 *,
 *::before,
 *::after {
@@ -112,6 +121,25 @@ summary:focus-visible {
   font-size: 14px;
   line-height: 1.4;
   text-transform: uppercase;
+}
+
+.header-control {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+}
+
+.theme-toggle {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--gray);
+  font-family: var(--mono);
+  font-size: 14px;
+  line-height: 1.4;
+  cursor: pointer;
 }
 
 .site-main {

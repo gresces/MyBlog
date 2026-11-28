@@ -20,13 +20,17 @@ hugo                  # 构建到 public/
 
 需要 Hugo extended ≥ 0.146（当前验证版本 v0.170.1）。
 
+## 主题
+
+页头右侧提供 `[dark]` / `[bright]` 切换；选择写入 `localStorage`，首次访问跟随系统配色。
+
 ## 部署
 
-推送 `main` 后，`.github/workflows/pages.yml` 会构建并发布到 GitHub Pages：
+源码与自动部署位于 https://github.com/gresces/gresces.github.io。推送 `main` 后，`.github/workflows/pages.yml` 会构建并发布到：
 
-https://gresces.github.io/MyBlog/
+https://gresces.github.io/
 
-工作流用 `actions/configure-pages` 获取 Pages 的 base URL，再通过 `hugo --baseURL` 注入，因此 `/MyBlog/` 子路径下的资源、`.txt` 链接和相对路径都能正确解析。
+工作流用 `actions/configure-pages` 获取 Pages 根 URL，再通过 `hugo --baseURL` 注入，根路径与 `.txt` 相对链接均按该 URL 解析。
 
 ## 纯文本输出
 
