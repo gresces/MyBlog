@@ -1,4 +1,5 @@
-{{ .Title }} — {{ .RelPermalink }}
+{{- $base := .RelPermalink -}}
+{{ .Title }} — ./
 
-{{ range .Data.Terms.Alphabetical }}{{ .Page.LinkTitle }} ({{ .Count }}) — {{ .Page.RelPermalink }}
+{{ range .Data.Terms.Alphabetical }}{{ .Page.LinkTitle }} ({{ .Count }}) — {{ strings.TrimPrefix $base .Page.RelPermalink }}
 {{ end -}}

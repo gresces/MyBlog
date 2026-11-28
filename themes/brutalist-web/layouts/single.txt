@@ -1,5 +1,5 @@
 {{- $tags := .GetTerms "tags" -}}
-{{- $meta := printf "Title: %s\nDate: %s\nURL: %s\n" .Title (.Date.Format "2006-01-02") .RelPermalink -}}
+{{- $meta := printf "Title: %s\nDate: %s\nURL: %s\n" .Title (.Date.Format "2006-01-02") "./" -}}
 {{- with $tags -}}
 {{- $names := slice -}}
 {{- range . -}}

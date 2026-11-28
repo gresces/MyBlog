@@ -24,7 +24,7 @@ hugo                  # 构建到 public/
 
 每个页面右上角的 `TEXT` 链接指向同页的 `index.txt`：
 
-- 文章页：`Title / Date / URL / Tags` 元数据 + 原始 Markdown 正文，供 agent 直接读取；链接均为站点相对路径（不含域名）。
+- 文章页：`Title / Date / URL / Tags` 元数据 + 原始 Markdown 正文，供 agent 直接读取；链接为相对 `.txt` 所在目录的严格相对路径。
 - 首页、文章列表、标签页与标签详情页：条目、日期和链接清单。
 - 页面 `<head>` 同时声明 `text/plain` alternate。
 

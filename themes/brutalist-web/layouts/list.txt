@@ -1,10 +1,11 @@
-{{ .Title }} — {{ .RelPermalink }}
+{{- $base := .RelPermalink -}}
+{{ .Title }} — ./
 {{- with .Content }}
 
 {{ . | plainify | chomp }}
 {{- end }}
 
 {{ range .Pages }}{{ .Date.Format "2006-01-02" }}  {{ .Title }}
-{{ .RelPermalink }}
+{{ strings.TrimPrefix $base .RelPermalink }}
 
 {{ end -}}
